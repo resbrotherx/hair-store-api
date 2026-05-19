@@ -1,0 +1,139 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+static/
+# If you collect static to a different folder, add it here:
+# /srv/myshop/staticfiles/
+
+# Django migrations (optional: include if you don't want to track migrations)
+# If you DO want migrations in VCS, remove these lines
+**/migrations/__pycache__/
+**/migrations/*.pyc
+**/migrations/*.py[co]
+# To ignore all migration files uncomment:
+# **/migrations/
+
+# Environment / secrets
+.env
+.env.* 
+*.env
+*.secrets
+secrets.json
+credentials.json
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+*.pid.lock
+run/
+tmp/
+temp/
+
+# Node / frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnp.*
+.pnp.js
+
+# Python packaging
+*.manifest
+*.spec
+
+# MyPy / linters / formatters
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Editor backups
+*~
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+.env.docker
+
+# Gunicorn socket
+/run/*.sock
+*.sock
+
+# Misc
+*.bak
+*.orig
